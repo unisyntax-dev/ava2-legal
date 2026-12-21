@@ -1,2 +1,3 @@
 # ava2-legal
-AVA2 public pages: home, privacy, terms
+
+Public pages for the AVA2 Google OAuth app: home, privacy policy, terms of use (EN/RU). Served by GitHub Pages at https://ava.blitzarena.win/.
